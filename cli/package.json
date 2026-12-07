@@ -1,0 +1,32 @@
+{
+  "name": "eskystudio",
+  "version": "1.0.0",
+  "description": "Official CLI for the Esky Studio public API (eskystudio.space) — studio overview, pages, blog search, case studies, company info and health, from the terminal.",
+  "type": "module",
+  "bin": {
+    "eskystudio": "bin/eskystudio.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "eskystudio",
+    "cli",
+    "api",
+    "mcp",
+    "agents"
+  ],
+  "homepage": "https://eskystudio.space/developers",
+  "bugs": "https://github.com/Eskyee/eskystudio-sdk/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eskyee/eskystudio-sdk.git",
+    "directory": "cli"
+  },
+  "author": "Esky Studio",
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eskystudio"
+version = "1.0.0"
+description = "Official Python client for the Esky Studio public API (eskystudio.space) — studio overview, pages, blog search, case studies, company info and health."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Esky Studio", email = "contact@eskystudio.space" }]
+keywords = ["eskystudio", "api", "sdk", "agents", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://eskystudio.space/developers"
+Documentation = "https://eskystudio.space/openapi.json"
+Repository = "https://github.com/Eskyee/eskystudio-sdk"
+Source = "https://github.com/Eskyee/eskystudio-sdk/tree/main/sdk/python"
+Issues = "https://github.com/Eskyee/eskystudio-sdk/issues"
+
+[tool.setuptools.packages.find]
+include = ["eskystudio*"]
